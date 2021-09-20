@@ -3,7 +3,7 @@
 # @author Alexis de Lattre <alexis.delattre@akretion.com>
 # @author Luc de Meyer <info@noviat.com>
 
-from odoo import fields, models
+from odoo import fields, models, _
 
 
 class IntrastatUnit(models.Model):
@@ -16,4 +16,5 @@ class IntrastatUnit(models.Model):
         comodel_name='product.uom', string='Regular UoM',
         help="Select the regular Unit of Measure of Odoo that corresponds "
         "to this Intrastat Supplementary Unit.")
+    coeff_conversion = fields.Float("Coefficient of conversion", help="Coefficient of conversion between net weight in kg. and quantity by supplement")
     active = fields.Boolean(default=True)

@@ -13,18 +13,18 @@ class IntrastatTransaction(models.Model):
     _rec_name = 'display_name'
     _sql_constraints = [(
         'intrastat_transaction_code_unique',
-        'UNIQUE(code, company_id)',
+        'UNIQUE(code)',
         'Code must be unique.')]
 
     code = fields.Char(string='Code', required=True)
-    description = fields.Text(string='Description')
+    description = fields.Text(string='Description', translate=True)
     display_name = fields.Char(
         compute='_compute_display_name_field', string="Display Name",
         readonly=True, store=True)
-    company_id = fields.Many2one(
-        comodel_name='res.company', string='Company',
-        default=lambda self: self.env['res.company']._company_default_get(
-            'intrastat.transaction'))
+    #company_id = fields.Many2one(
+    #    comodel_name='res.company', string='Company',
+    #    default=lambda self: self.env['res.company']._company_default_get(
+    #        'intrastat.transaction'))
 
     @api.multi
     @api.depends('code', 'description')

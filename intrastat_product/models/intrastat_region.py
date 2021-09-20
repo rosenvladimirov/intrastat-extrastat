@@ -1,7 +1,7 @@
 # Copyright 2009-2018 Noviat nv/sa (www.noviat.com).
 # @author Luc de Meyer <info@noviat.com>
 
-from odoo import fields, models
+from odoo import fields, models, api, _
 
 
 class IntrastatRegion(models.Model):
@@ -18,7 +18,19 @@ class IntrastatRegion(models.Model):
         string='Country', required=True)
     name = fields.Char(string='Name', translate=True)
     description = fields.Char(string='Description')
+    is_city = fields.Boolean('This is city')
     company_id = fields.Many2one(
         comodel_name='res.company', string='Company',
         default=lambda self: self.env['res.company']._company_default_get(
             'intrastat.region'))
+
+    @api.multi
+    @api.depends('name', 'code')
+    def name_get(self):
+        result = []
+        for region in self:
+            name = region.name
+            if region.code:
+                name = '[%s] %s' % (region.code, name)
+            result.append((region.id, name))
+        return result

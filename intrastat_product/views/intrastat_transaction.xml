@@ -18,7 +18,7 @@
           <group>
             <field name="code"/>
             <field name="description"/>
-            <field name="company_id" groups="base.group_multi_company"/>
+            <!-- <field name="company_id" groups="base.group_multi_company"/> -->
           </group>
         </form>
       </field>
@@ -31,7 +31,7 @@
         <tree string="Intrastat Transaction Types">
           <field name="code"/>
           <field name="description"/>
-          <field name="company_id" groups="base.group_multi_company"/>
+          <!-- <field name="company_id" groups="base.group_multi_company"/> -->
         </tree>
       </field>
     </record>
@@ -43,10 +43,12 @@
         <search string="Search Intrastat Transaction Types">
           <field name="description" string="Code or Description"
             filter_domain="['|', ('code', 'ilike', self), ('description', 'ilike', self)]"/>
+            <!--
             <group string="Group By" name="groupby">
                 <filter name="company_groupby" string="Company"
                     context="{'group_by': 'company_id'}"/>
             </group>
+            -->
         </search>
       </field>
     </record>

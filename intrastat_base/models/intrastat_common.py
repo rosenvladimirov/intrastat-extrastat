@@ -24,12 +24,15 @@ class IntrastatCommon(models.AbstractModel):
     def _compute_numbers(self):
         for this in self:
             total_amount = 0  # it is an integer
+            total_weight = 0
             num_lines = 0
             for line in this.declaration_line_ids:
                 total_amount += line.amount_company_currency
+                total_weight += line.weight
                 num_lines += 1
             this.num_decl_lines = num_lines
             this.total_amount = total_amount
+            this.total_weight = total_weight
 
     @api.multi
     def _check_generate_lines(self):

@@ -4,7 +4,7 @@
 # @author Luc de Meyer <info@noviat.com>
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import api, fields, models
+from odoo import api, fields, models, _
 
 
 class HSCode(models.Model):
@@ -30,10 +30,10 @@ class HSCode(models.Model):
         "The national code starts with the 6 digits of the H.S. and often "
         "has a few additional digits to extend the H.S. code.")
     active = fields.Boolean(default=True)
-    company_id = fields.Many2one(
-        'res.company', string='Company', readonly=True, required=True,
-        default=lambda self: self.env['res.company']._company_default_get(
-            'hs.code'))
+    #company_id = fields.Many2one(
+    #    'res.company', string='Company', readonly=True, required=True,
+    #    default=lambda self: self.env['res.company']._company_default_get(
+    #        'hs.code'))
     product_categ_ids = fields.One2many(
         comodel_name='product.category',
         inverse_name='hs_code_id',
@@ -63,7 +63,7 @@ class HSCode(models.Model):
                 or display_name
 
     _sql_constraints = [
-        ('local_code_company_uniq', 'unique(local_code, company_id)',
+        ('local_code_company_uniq', 'unique(local_code)',
          'This code already exists for this company !'),
     ]
 

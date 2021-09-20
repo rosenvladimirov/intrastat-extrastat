@@ -32,6 +32,7 @@
         'views/account_invoice.xml',
         'views/sale_order.xml',
         'views/stock_warehouse.xml',
+        'views/stock_move_line_views.xml',
         'security/intrastat_security.xml',
         'security/ir.model.access.csv',
         'data/intrastat_transport_mode.xml',

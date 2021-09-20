@@ -28,7 +28,7 @@
           <field name="hs_code"/>
           <field name="local_code"/>
           <field name="description"/>
-          <field name="company_id" groups="base.group_multi_company"/>
+          <!-- <field name="company_id" groups="base.group_multi_company"/> -->
         </tree>
       </field>
     </record>
@@ -39,19 +39,28 @@
       <field name="model">hs.code</field>
       <field name="arch" type="xml">
         <form string="H.S. Code">
-          <group name="main">
-            <field name="local_code" />
-            <field name="hs_code"/>
-            <field name="description"/>
-            <field name="company_id" groups="base.group_multi_company"/>
-            <field name="active"/>
-          </group>
-          <group name="product-categ" string="Product Categories">
-            <field name="product_categ_ids" nolabel="1"/>
-          </group>
-          <group name="product-tmpl" string="Products">
-            <field name="product_tmpl_ids" nolabel="1"/>
-          </group>
+          <sheet>
+            <div class="oe_button_box" name="button_box">
+                <button name="toggle_active" type="object"
+                        class="oe_stat_button" icon="fa-archive">
+                    <field name="active" widget="boolean_button"
+                        options='{"terminology": "archive"}'/>
+                </button>
+            </div>
+            <group name="main">
+              <field name="local_code" />
+              <field name="hs_code"/>
+              <field name="description"/>
+              <!-- <field name="company_id" groups="base.group_multi_company"/> -->
+              <!-- <field name="active"/> -->
+            </group>
+            <group name="product-categ" string="Product Categories">
+              <field name="product_categ_ids" nolabel="1"/>
+            </group>
+            <group name="product-tmpl" string="Products">
+              <field name="product_tmpl_ids" nolabel="1"/>
+            </group>
+          </sheet>
         </form>
       </field>
     </record>

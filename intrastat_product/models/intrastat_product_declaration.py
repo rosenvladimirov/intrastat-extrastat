@@ -106,6 +106,9 @@ class IntrastatProductDeclaration(models.Model):
     total_amount = fields.Integer(
         compute='_compute_numbers', string='Total Fiscal Amount', store=True,
         help="Total fiscal amount in company currency of the declaration.")
+    total_weight = fields.Integer(
+        compute='_compute_numbers', string='Total weight', store=True,
+        help="Total weight of the declaration.")
     currency_id = fields.Many2one(
         'res.currency', related='company_id.currency_id', readonly=True,
         string='Currency')
@@ -126,6 +129,7 @@ class IntrastatProductDeclaration(models.Model):
     valid = fields.Boolean(
         compute='_compute_check_validity',
         string='Valid')
+    discard = fields.Boolean('Discard the H.S. Available checks', default=True)
 
     @api.model
     def _get_type(self):
@@ -148,9 +152,9 @@ class IntrastatProductDeclaration(models.Model):
     @api.model
     def _get_action(self):
         return [
-            ('replace', _('Replace')),
-            ('append', _('Append')),
-            ('nihil', _('Nihil'))]
+            ('replace', 'Replace'),
+            ('append', 'Append'),
+            ('nihil', 'Nihil')]
 
     @api.multi
     @api.depends('company_id')
@@ -244,12 +248,13 @@ class IntrastatProductDeclaration(models.Model):
         pce_uom_categ = self._get_uom_refs('pce_uom_categ')
         pce_uom = self._get_uom_refs('pce_uom')
         weight = suppl_unit_qty = 0.0
+        coeff_unit_to_supplement, coeff_unit_to_euro = self.env['intrastat.unit.conversion']._get_coeff(hs_code.id, intrastat_unit_id.id)
 
         if not source_uom:
             note = "\n" + _(
                 "Missing unit of measure on the line with %d "
                 "product(s) '%s' on invoice '%s'."
-            ) % (line_qty, product.name_get()[0][1], invoice.number)
+            ) % (line_qty, product.name_get() and product.name_get()[0][1] or '', invoice.number)
             note += "\n" + _(
                 "Please adjust this line manually.")
             self._note += note
@@ -318,7 +323,7 @@ class IntrastatProductDeclaration(models.Model):
             self._note += note
             return weight, suppl_unit_qty
 
-        return weight, suppl_unit_qty
+        return weight*coeff_unit_to_supplement, suppl_unit_qty
 
     def _get_amount(self, inv_line):
         invoice = inv_line.invoice_id
@@ -368,15 +373,17 @@ class IntrastatProductDeclaration(models.Model):
         return region
 
     def _get_transport(self, inv_line):
-        transport = inv_line.invoice_id.intrastat_transport_id \
-            or self.company_id.intrastat_transport_id
-        if not transport:
-            msg = _(
-                "The default Intrastat Transport Mode "
-                "of the Company is not set, "
-                "please configure it first.")
-            self._account_config_warning(msg)
-        return transport
+        if self._extended:
+            transport = inv_line.invoice_id.intrastat_transport_id \
+                or self.company_id.intrastat_transport_id
+            if not transport:
+                msg = _(
+                    "The default Intrastat Transport Mode "
+                    "of the Company is not set, "
+                    "please configure it first.")
+                self._account_config_warning(msg)
+            return transport
+        return False
 
     def _get_incoterm(self, inv_line):
         incoterm = inv_line.invoice_id.incoterms_id \
@@ -439,8 +446,8 @@ class IntrastatProductDeclaration(models.Model):
         start_date = date(int(self.year), self.month, 1)
         end_date = start_date + relativedelta(day=1, months=+1, days=-1)
         domain = [
-            ('date_invoice', '>=', start_date),
-            ('date_invoice', '<=', end_date),
+            ('date', '>=', start_date),
+            ('date', '<=', end_date),
             ('state', 'in', ['open', 'paid']),
             ('intrastat_country', '=', True),
             ('company_id', '=', self.company_id.id)]
@@ -523,7 +530,8 @@ class IntrastatProductDeclaration(models.Model):
                                 inv_line.product_id.name_get()[0][1],
                                 inv_line.invoice_id.number)
                         self._note += note
-                        continue
+                        if not self.discard:
+                            continue
                 else:
                     _logger.info(
                         'Skipping invoice line %s qty %s '
@@ -553,6 +561,7 @@ class IntrastatProductDeclaration(models.Model):
                     'product_id': inv_line.product_id.id,
                     'hs_code_id': hs_code.id,
                     'weight': weight,
+                    'quantity': inv_line.quantity,
                     'suppl_unit_qty': suppl_unit_qty,
                     'amount_company_currency': amount_company_currency,
                     'amount_accessory_cost_company_currency': 0.0,
@@ -563,8 +572,8 @@ class IntrastatProductDeclaration(models.Model):
                 }
 
                 # extended declaration
-                if self._extended:
-                    transport = self._get_transport(inv_line)
+                transport = self._get_transport(inv_line)
+                if transport:
                     line_vals.update({
                         'transport_id': transport.id,
                     })
@@ -691,6 +700,7 @@ class IntrastatProductDeclaration(models.Model):
 
     def _fields_to_sum(self):
         fields_to_sum = [
+            'quantity',
             'weight',
             'suppl_unit_qty',
             ]
@@ -755,6 +765,20 @@ class IntrastatProductDeclaration(models.Model):
         else:
             raise UserError(
                 _("No XML File has been generated."))
+
+    @api.multi
+    def create_csv(self):
+        if self.env.context.get('computation_lines'):
+            report_file = 'instrastat_transactions'
+        else:
+            report_file = 'instrastat_declaration_lines'
+        return {
+            'type': 'ir.actions.report',
+            'report_type': 'csv',
+            'report_name': 'intrastat_product.product_declaration_csv',
+            'context': dict(self.env.context, report_file=report_file),
+            'data': {'dynamic_report': True},
+        }
 
     @api.multi
     def create_xls(self):
@@ -857,6 +881,7 @@ class IntrastatProductComputationLine(models.Model):
         'intrastat.unit', related='hs_code_id.intrastat_unit_id',
         string='Suppl. Unit', readonly=True,
         help="Intrastat Supplementary Unit")
+    quantity = fields.Float(string='Quantity', digits=dp.get_precision('Product Unit of Measure'))
     weight = fields.Float(
         string='Weight',
         digits=dp.get_precision('Stock Weight'), help="Net weight in Kg")
@@ -948,6 +973,7 @@ class IntrastatProductDeclarationLine(models.Model):
         'intrastat.unit', related='hs_code_id.intrastat_unit_id',
         string='Suppl. Unit', readonly=True,
         help="Intrastat Supplementary Unit")
+    quantity = fields.Float(string='Quantity', digits=dp.get_precision('Product Unit of Measure'))
     weight = fields.Integer(
         string='Weight', help="Net weight in Kg")
     suppl_unit_qty = fields.Integer(
@@ -972,3 +998,12 @@ class IntrastatProductDeclarationLine(models.Model):
     product_origin_country_id = fields.Many2one(
         'res.country', string='Country of Origin of the Product',
         help="Country of origin of the product i.e. product 'made in ____'")
+
+    @api.multi
+    @api.depends('hs_code_id.local_code', 'transaction_id.code', 'src_dest_country_id.code')
+    def name_get(self):
+        result = []
+        for declar in self:
+            name = ' - '.join([declar.hs_code_id.local_code, declar.transaction_id.code, declar.src_dest_country_id.code])
+            result.append((declar.id, name))
+        return result

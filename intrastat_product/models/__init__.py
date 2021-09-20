@@ -7,5 +7,8 @@ from . import intrastat_region
 from . import intrastat_transaction
 from . import intrastat_transport_mode
 from . import intrastat_unit
+from . import intrastat_unit_conversion
 from . import sale_order
 from . import stock_warehouse
+from . import stock_picking
+from . import stock_move_line

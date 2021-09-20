@@ -21,10 +21,12 @@ class ProductTemplate(models.Model):
         'res.country', string='Country of Origin',
         help="Country of origin of the product i.e. product "
         "'made in ____'.")
+    hs_code_categ_id = fields.Many2one(string="H.S. Code From category", compute="_get_hs_code_categ_id", comodel_name="hs.code", track_visibility='onchange')
 
-
-class ProductProduct(models.Model):
-    _inherit = 'product.product'
+    @api.multi
+    def _get_hs_code_categ_id(self):
+        for record in self:
+            record.ensure_one().hs_code_categ_id = record.get_hs_code_recursively().id
 
     @api.multi
     def get_hs_code_recursively(self):
@@ -38,3 +40,12 @@ class ProductProduct(models.Model):
             elif self.categ_id:
                 res = self.categ_id.get_hs_code_recursively()
             return res
+
+
+class ProductProduct(models.Model):
+    _inherit = "product.product"
+
+
+    @api.multi
+    def get_hs_code_recursively(self):
+        return self.product_tmpl_id.get_hs_code_recursively()

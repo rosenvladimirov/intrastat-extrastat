@@ -14,10 +14,10 @@
     'summary': 'Base module for Product Import/Export reports',
     'author': 'brain-tec AG, Akretion, Noviat, '
               'Odoo Community Association (OCA)',
-    'depends': ['product'],
+    'depends': ['product', 'sale', 'account'],
     'conflicts': ['report_intrastat'],
     'data': [
-        'security/product_hs_security.xml',
+        #'security/product_hs_security.xml',
         'security/ir.model.access.csv',
         'views/hs_code.xml',
         'views/product_category.xml',

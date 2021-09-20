@@ -41,6 +41,7 @@
                 <field name="action"/>
                 <field name="revision"/>
                 <field name="total_amount" widget="monetary" options="{'currency_field': 'currency_id'}"/>
+                <field name="total_weight"/>
                 <field name="num_decl_lines"/>
                 <field name="company_id" groups="base.group_multi_company" widget="selection"/>
                 <field name="company_country_code" invisible="1"/>
@@ -51,6 +52,8 @@
               <page string="Transactions">
                 <header>
                   <button name="create_xls" type="object" string="Excel Export"
+                          context="{'computation_lines': 1}"/>
+                  <button name="create_csv" type="object" string="CSV Export"
                           context="{'computation_lines': 1}"/>
                 </header>
                 <group name="computation_lines">
@@ -63,6 +66,8 @@
                 <header>
                   <button name="create_xls" type="object" string="Excel Export"
                           context="{'declaration_lines': 1}"/>
+                  <button name="create_csv" type="object" string="CSV Export"
+                          context="{'computation_lines': 1}"/>
                 </header>
                 <group name="declaration_lines">
                   <field name="declaration_line_ids"
