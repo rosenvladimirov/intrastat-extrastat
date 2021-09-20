@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_move_line_form" model="ir.ui.view">
+        <field name="name">stock.move.line.form</field>
+        <field name="model">stock.move.line</field>
+        <field name="inherit_id" ref="stock.view_move_line_form"/>
+        <field name="arch" type="xml">
+            <field name="lot_id" position="before">
+                <field name="weight" string="Total net weight"/>
+            </field>
+        </field>
+    </record>
+    <record id="view_picking_intrastat_form" model="ir.ui.view">
+        <field name="name">stock.picking.intrastat.form</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='move_line_ids']/tree/field[@name='qty_done']" position="after">
+                <field name="weight" string="Total net weight"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_stock_move_line_operation_tree_intrastat" model="ir.ui.view">
+        <field name="name">stock.move.line.operations.intrastat.tree</field>
+        <field name="model">stock.move.line</field>
+        <field name="inherit_id" ref="stock.view_stock_move_line_operation_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='qty_done']" position="after">
+                <field name="weight" string="Total net weight"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
