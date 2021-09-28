@@ -1,0 +1,1149 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#	* intrastat_product
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 11.0-20180630\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-08-13 12:32+0000\n"
+"PO-Revision-Date: 2018-08-13 12:32+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "01"
+msgstr "01"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "02"
+msgstr "02"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "03"
+msgstr "03"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "04"
+msgstr "04"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "05"
+msgstr "05"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "06"
+msgstr "06"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "07"
+msgstr "07"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "08"
+msgstr "08"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "09"
+msgstr "09"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "10"
+msgstr "10"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "11"
+msgstr "11"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,month:0
+msgid "12"
+msgstr "12"
+
+#. module: intrastat_product
+#: sql_constraint:intrastat.product.declaration:0
+msgid "A declaration of the same type already exists for this month !\n"
+"You should update the existing declaration or change the revision number of this one."
+msgstr "A declaration of the same type already exists for this month !\n"
+"You should update the existing declaration or change the revision number of this one."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_amount_accessory_cost_company_currency
+msgid "Accessory Costs"
+msgstr "Accessory Costs"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_action
+msgid "Action"
+msgstr "Akcja"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_active
+msgid "Active"
+msgstr "Aktywne"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_4
+msgid "Air"
+msgstr "Air"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_4
+msgid "Air Transport"
+msgstr "Air Transport"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_amount_accessory_cost_company_currency
+msgid "Amount in company currency of the accessory costs related to this invoice line (by default, these accessory costs are computed at the pro-rata of the amount of each invoice line."
+msgstr "Amount in company currency of the accessory costs related to this invoice line (by default, these accessory costs are computed at the pro-rata of the amount of each invoice line."
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_amount_company_currency
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_amount_company_currency
+msgid "Amount in company currency to write in the declaration. Amount in company currency = amount in invoice currency converted to company currency with the rate of the invoice date."
+msgstr "Amount in company currency to write in the declaration. Amount in company currency = amount in invoice currency converted to company currency with the rate of the invoice date."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_arrivals
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_arrivals
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Arrivals"
+msgstr "Arrivals"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+msgid "Back to Draft"
+msgstr "Back to Draft"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_code
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_code
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_code
+msgid "Code"
+msgstr "Kod"
+
+#. module: intrastat_product
+#: sql_constraint:intrastat.region:0
+#: sql_constraint:intrastat.transaction:0
+#: sql_constraint:intrastat.transport_mode:0
+msgid "Code must be unique."
+msgstr "Code must be unique."
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+msgid "Code or Description"
+msgstr "Code or Description"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_res_company
+msgid "Companies"
+msgstr "Firmy"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_company_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_company_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_company_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_company_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_company_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+msgid "Company"
+msgstr "Firma"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_company_country_code
+msgid "Company Country Code"
+msgstr "Company Country Code"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_company_currency_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_company_currency_id
+msgid "Company currency"
+msgstr "Company currency"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_computation_line_ids
+msgid "Computation Lines"
+msgstr "Computation Lines"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:272
+#, python-format
+msgid "Conversion from Intrastat Supplementary Unit '%s' to Unit of Measure is not implemented yet."
+msgstr "Conversion from Intrastat Supplementary Unit '%s' to Unit of Measure is not implemented yet."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:287
+#, python-format
+msgid "Conversion from unit of measure '%s' to '%s' is not implemented yet."
+msgstr "Conversion from unit of measure '%s' to '%s' is not implemented yet."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:321
+#, python-format
+msgid "Conversion from unit of measure '%s' to 'Kg' is not implemented yet. It is needed for product '%s'."
+msgstr "Conversion from unit of measure '%s' to 'Kg' is not implemented yet. It is needed for product '%s'."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_src_dest_country_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_src_dest_country_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_country_id
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_country_id
+msgid "Country"
+msgstr "Kraj"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_product_origin_country_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_product_origin_country_id
+msgid "Country of Origin of the Product"
+msgstr "Country of Origin of the Product"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_src_dest_country_id
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_src_dest_country_id
+msgid "Country of Origin/Destination"
+msgstr "Country of Origin/Destination"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_product_origin_country_id
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_product_origin_country_id
+msgid "Country of origin of the product i.e. product 'made in ____'"
+msgstr "Country of origin of the product i.e. product 'made in ____'"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_create_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_create_uid
+msgid "Created by"
+msgstr "Utworzone przez"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_create_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_create_date
+msgid "Created on"
+msgstr "Utworzono"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_currency_id
+msgid "Currency"
+msgstr "Waluta"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Date"
+msgstr "Data"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+msgid "Declaration"
+msgstr "Declaration"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_declaration_line_id
+msgid "Declaration Line"
+msgstr "Declaration Line"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+msgid "Declaration Lines"
+msgstr "Declaration Lines"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:30
+#, python-format
+msgid "Declaration for Arrivals"
+msgstr "Declaration for Arrivals"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:32
+#, python-format
+msgid "Declaration for Dispatches"
+msgstr "Declaration for Dispatches"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_incoterm_id
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_incoterm_id
+msgid "Default Incoterm for Intrastat"
+msgstr "Default Incoterm for Intrastat"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_region_id
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_region_id
+msgid "Default Intrastat Region"
+msgstr "Default Intrastat Region"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_transaction_out_invoice
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_transaction_out_invoice
+msgid "Default Intrastat Transaction For Customer Invoice"
+msgstr "Default Intrastat Transaction For Customer Invoice"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_transaction_in_invoice
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_transaction_in_invoice
+msgid "Default Intrastat Transaction For Supplier Invoices"
+msgstr "Default Intrastat Transaction For Supplier Invoices"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_transaction_in_refund
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_transaction_in_refund
+msgid "Default Intrastat Transaction For Supplier Refunds"
+msgstr "Default Intrastat Transaction For Supplier Refunds"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_transaction_out_refund
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_transaction_out_refund
+msgid "Default Intrastat Transaction for Customer Refunds"
+msgstr "Default Intrastat Transaction for Customer Refunds"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_transport_id
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_transport_id
+msgid "Default Transport Mode"
+msgstr "Default Transport Mode"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_description
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_description
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_description
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_description
+msgid "Description"
+msgstr "Opis"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.invoice_form
+msgid "Destination Country"
+msgstr "Destination Country"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.invoice_supplier_form
+msgid "Destination Region"
+msgstr "Destination Region"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_account_invoice_src_dest_country_id
+msgid "Destination country for dispatches. Origin country for arrivals."
+msgstr "Destination country for dispatches. Origin country for arrivals."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_dispatches
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_dispatches
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Dispatches"
+msgstr "Dispatches"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_display_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_display_name
+msgid "Display Name"
+msgstr "Wyświetlana nazwa "
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,state:0
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Done"
+msgstr "Wykonano"
+
+#. module: intrastat_product
+#: selection:intrastat.product.declaration,state:0
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Draft"
+msgstr "Projekt"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:39
+#, python-format
+msgid "Extended"
+msgstr "Extended"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_amount_company_currency
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_amount_company_currency
+msgid "Fiscal Value"
+msgstr "Fiscal Value"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_7
+msgid "Fixed installations"
+msgstr "Fixed installations"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_7
+msgid "Fixed transport installations (e.g. pipelines, high-tension cables)"
+msgstr "Fixed transport installations (e.g. pipelines, high-tension cables)"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "For in"
+msgstr "For in"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "For in Refund"
+msgstr "For in Refund"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "For out"
+msgstr "For out"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "For out Refund"
+msgstr "For out Refund"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:686
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, python-format
+msgid "Generate Declaration Lines"
+msgstr "Generate Declaration Lines"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:619
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, python-format
+msgid "Generate Lines from Invoices"
+msgstr "Generate Lines from Invoices"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:709
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+#, python-format
+msgid "Generate XML Declaration File"
+msgstr "Generate XML Declaration File"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:651
+#, python-format
+msgid "Generate lines from invoices: results"
+msgstr "Generate lines from invoices: results"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:221
+#, python-format
+msgid "Go to Accounting Configuration Settings screen"
+msgstr "Go to Accounting Configuration Settings screen"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+msgid "Group By"
+msgstr "Grupuj wg"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_hs_code
+msgid "H.S. Code"
+msgstr "H.S. Code"
+
+#. module: intrastat_product
+#: model:ir.ui.menu,name:intrastat_product.intrastat_code_menu
+msgid "H.S. Codes"
+msgstr "H.S. Codes"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_id
+msgid "ID"
+msgstr "ID"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat_accessory_costs
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat_accessory_costs
+msgid "Include Accessory Costs in Fiscal Value of Product"
+msgstr "Include Accessory Costs in Fiscal Value of Product"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_incoterm_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_incoterm_id
+msgid "Incoterm"
+msgstr "Incoterm"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_8
+msgid "Inland waterway"
+msgstr "Inland waterway"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_8
+msgid "Inland waterway transport"
+msgstr "Inland waterway transport"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_res_company_intrastat_incoterm_id
+#: model:ir.model.fields,help:intrastat_product.field_res_config_settings_intrastat_incoterm_id
+msgid "International Commercial Terms are a series of predefined commercial terms used in international transactions."
+msgstr "Międzynarodowe warunki handlowe są zestawem predefiniowanych procedur."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_line_hs_code_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_hs_code_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_hs_code_id
+msgid "Intrastat Code"
+msgstr "Intrastat Code"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/hs_code.py:26
+#, python-format
+msgid "Intrastat Codes should contain 8 digits. This is not the case for Intrastat Code '%s' which has %d digits."
+msgstr "Intrastat Codes should contain 8 digits. This is not the case for Intrastat Code '%s' which has %d digits."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/hs_code.py:21
+#, python-format
+msgid "Intrastat Codes should only contain digits. This is not the case for code '%s'."
+msgstr "Intrastat Codes should only contain digits. This is not the case for code '%s'."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_intrastat_country
+msgid "Intrastat Country"
+msgstr "Intrastat Country"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_intrastat
+#: model:ir.model.fields,field_description:intrastat_product.field_res_company_intrastat
+#: model:ir.model.fields,field_description:intrastat_product.field_res_config_settings_intrastat
+#: model:ir.model.fields,field_description:intrastat_product.field_sale_order_intrastat
+msgid "Intrastat Declaration"
+msgstr "Intrastat Declaration"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_form
+msgid "Intrastat Declaration Line"
+msgstr "Intrastat Declaration Line"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_tree
+msgid "Intrastat Declaration Lines"
+msgstr "Intrastat Declaration Lines"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_graph
+msgid "Intrastat Product"
+msgstr "Intrastat Product"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_product_computation_line
+msgid "Intrastat Product Computataion Lines"
+msgstr "Intrastat Product Computataion Lines"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_computation_line_ids
+msgid "Intrastat Product Computation Lines"
+msgstr "Intrastat Product Computation Lines"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_parent_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_parent_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+msgid "Intrastat Product Declaration"
+msgstr "Intrastat Product Declaration"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_product_declaration_line
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_declaration_line_ids
+msgid "Intrastat Product Declaration Lines"
+msgstr "Intrastat Product Declaration Lines"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_tree
+msgid "Intrastat Product Declarations"
+msgstr "Intrastat Product Declarations"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_product_declaration
+msgid "Intrastat Product Report Base Object"
+msgstr "Intrastat Product Report Base Object"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_region
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_region_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_region_id
+#: model:ir.model.fields,field_description:intrastat_product.field_stock_warehouse_region_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_region_view_form
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_region_view_tree
+msgid "Intrastat Region"
+msgstr "Intrastat Region"
+
+#. module: intrastat_product
+#: model:ir.actions.act_window,name:intrastat_product.intrastat_region_action
+#: model:ir.ui.menu,name:intrastat_product.intrastat_region_menu
+msgid "Intrastat Regions"
+msgstr "Intrastat Regions"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_hs_code_intrastat_unit_id
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_intrastat_unit_id
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_intrastat_unit_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_unit_form
+msgid "Intrastat Supplementary Unit"
+msgstr "Intrastat Supplementary Unit"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_unit
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_unit_tree
+msgid "Intrastat Supplementary Units"
+msgstr "Intrastat Supplementary Units"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_transaction
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_transaction_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_transaction_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+msgid "Intrastat Transaction"
+msgstr "Intrastat Transaction"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_intrastat_transaction_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_form
+msgid "Intrastat Transaction Type"
+msgstr "Intrastat Transaction Type"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_tree
+msgid "Intrastat Transaction Types"
+msgstr "Intrastat Transaction Types"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_intrastat_transport_mode
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_intrastat_transport_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transport_mode_form
+msgid "Intrastat Transport Mode"
+msgstr "Intrastat Transport Mode"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transport_mode_tree
+msgid "Intrastat Transportat Modes"
+msgstr "Intrastat Transportat Modes"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_account_invoice_intrastat_transaction_id
+msgid "Intrastat nature of transaction"
+msgstr "Intrastat nature of transaction"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:165
+#, python-format
+msgid "Invalid Year !"
+msgstr "Invalid Year !"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_stock_location
+msgid "Inventory Locations"
+msgstr "Strefy Magazynowe"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_account_invoice
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_invoice_id
+msgid "Invoice"
+msgstr "Faktura"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_account_invoice_line
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_invoice_line_id
+msgid "Invoice Line"
+msgstr "Pozycja faktury"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_form
+msgid "Kg"
+msgstr "Kg"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode___last_update
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit___last_update
+msgid "Last Modified on"
+msgstr "Ostatnio modyfikowano"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_write_uid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_write_uid
+msgid "Last Updated by"
+msgstr "Ostatnio modyfikowane przez"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transaction_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_write_date
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_write_date
+msgid "Last Updated on"
+msgstr "Ostatnia zmiana"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:527
+#, python-format
+msgid "Missing H.S. code on product %s. This product is present in invoice %s."
+msgstr "Missing H.S. code on product %s. This product is present in invoice %s."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:304
+#, python-format
+msgid "Missing net weight on product %s."
+msgstr "Missing net weight on product %s."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:260
+#, python-format
+msgid "Missing unit of measure on the line with %d product(s) '%s' on invoice '%s'."
+msgstr "Missing unit of measure on the line with %d product(s) '%s' on invoice '%s'."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_month
+msgid "Month"
+msgstr "Month"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_region_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_transport_mode_name
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_name
+msgid "Name"
+msgstr "Nazwa"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transport_mode_search
+msgid "Name, Code or Description"
+msgstr "Name, Code or Description"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_weight
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_weight
+msgid "Net weight in Kg"
+msgstr "Net weight in Kg"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:719
+#, python-format
+msgid "No XML File has been generated."
+msgstr "No XML File has been generated."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:638
+#, python-format
+msgid "No records found for the selected period !"
+msgstr "No records found for the selected period !"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_note
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+msgid "Notes"
+msgstr "Notatki"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_num_decl_lines
+msgid "Number of Declaration Lines"
+msgstr "Number of Declaration Lines"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.invoice_supplier_form
+msgid "Origin Country"
+msgstr "Origin Country"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.invoice_form
+msgid "Origin Region"
+msgstr "Origin Region"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_account_invoice_src_dest_region_id
+msgid "Origin region for dispatches, destination region for arrivals. This field is used for the Intrastat Declaration."
+msgstr "Origin region for dispatches, destination region for arrivals. This field is used for the Intrastat Declaration."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_src_dest_country_id
+msgid "Origin/Destination Country"
+msgstr "Origin/Destination Country"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_account_invoice_src_dest_region_id
+msgid "Origin/Destination Region"
+msgstr "Origin/Destination Region"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_9
+msgid "Own propulsion"
+msgstr "Own propulsion"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_9
+msgid "Own propulsion (imported or exported means of transport crossing the border under their own power, e.g. aircraft, lorries, boats, etc.)"
+msgstr "Own propulsion (imported or exported means of transport crossing the border under their own power, e.g. aircraft, lorries, boats, etc.)"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_year_month
+msgid "Period"
+msgstr "Period"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:264
+#, python-format
+msgid "Please adjust this line manually."
+msgstr "Please adjust this line manually."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:276
+#, python-format
+msgid "Please correct the Intrastat Supplementary Unit settings and regenerate the lines or adjust the lines with Intrastat Code '%s' manually"
+msgstr "Please correct the Intrastat Supplementary Unit settings and regenerate the lines or adjust the lines with Intrastat Code '%s' manually"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:307
+#, python-format
+msgid "Please correct the product record and regenerate the lines or adjust the impacted lines manually"
+msgstr "Please correct the product record and regenerate the lines or adjust the impacted lines manually"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:291
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:325
+#, python-format
+msgid "Please correct the unit of measure settings and regenerate the lines or adjust the impacted lines manually"
+msgstr "Please correct the unit of measure settings and regenerate the lines or adjust the impacted lines manually"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "Please fill The default intrastat transaction for incoming invoices"
+msgstr "Please fill The default intrastat transaction for incoming invoices"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "Please fill The default intrastat transaction for incoming refund invoices"
+msgstr "Please fill The default intrastat transaction for incoming refund invoices"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "Please fill The default intrastat transaction for outgoing invoices"
+msgstr "Please fill The default intrastat transaction for outgoing invoices"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.res_config_settings_view_form
+msgid "Please fill The default intrastat transaction for outgoing refund invoices"
+msgstr "Please fill The default intrastat transaction for outgoing refund invoices"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_5
+msgid "Post"
+msgstr "Post"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_5
+msgid "Postal consignments"
+msgstr "Postal consignments"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_product_id
+msgid "Product"
+msgstr "Produkt"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_tree
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_tree
+msgid "Product C/O"
+msgstr "Product C/O"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_sale_order
+msgid "Quotation"
+msgstr "Oferta"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_2
+msgid "Rail"
+msgstr "Rail"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_2
+msgid "Railway transport (including lorries on railway wagons)"
+msgstr "Railway transport (including lorries on railway wagons)"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_unit_uom_id
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+msgid "Regular UoM"
+msgstr "Regular UoM"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_line_view_form
+msgid "Related Transactions"
+msgstr "Related Transactions"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_reporting_level
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_reporting_level
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_reporting_level
+msgid "Reporting Level"
+msgstr "Reporting Level"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_revision
+msgid "Revision"
+msgstr "Revision"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_3
+msgid "Road"
+msgstr "Road"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_3
+msgid "Road Transport"
+msgstr "Road Transport"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,name:intrastat_product.intrastat_transport_1
+msgid "Sea"
+msgstr "Sea"
+
+#. module: intrastat_product
+#: model:intrastat.transport_mode,description:intrastat_product.intrastat_transport_1
+msgid "Sea Transport (including wagons, motor vehicles, trailers, semi-trailers and lighters on board of a ship)"
+msgstr "Sea Transport (including wagons, motor vehicles, trailers, semi-trailers and lighters on board of a ship)"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Search Intrastat Product Declarations"
+msgstr "Search Intrastat Product Declarations"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_unit_search
+msgid "Search Intrastat Supplementary Units"
+msgstr "Search Intrastat Supplementary Units"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transaction_mode_search
+msgid "Search Intrastat Transaction Types"
+msgstr "Search Intrastat Transaction Types"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_transport_mode_search
+msgid "Search Intrastat Transport Modes"
+msgstr "Search Intrastat Transport Modes"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_type
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_type
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_type
+msgid "Select the declaration type."
+msgstr "Select the declaration type."
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_unit_uom_id
+msgid "Select the regular Unit of Measure of Odoo that corresponds to this Intrastat Supplementary Unit."
+msgstr "Select the regular Unit of Measure of Odoo that corresponds to this Intrastat Supplementary Unit."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:38
+#, python-format
+msgid "Standard"
+msgstr "Standard"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_state
+msgid "State"
+msgstr "Stan"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_state
+msgid "State of the declaration. When the state is set to 'Done', the parameters become read-only."
+msgstr "State of the declaration. When the state is set to 'Done', the parameters become read-only."
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_intrastat_unit_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_intrastat_unit_id
+msgid "Suppl. Unit"
+msgstr "Suppl. Unit"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_suppl_unit_qty
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_suppl_unit_qty
+msgid "Suppl. Unit Qty"
+msgstr "Suppl. Unit Qty"
+
+#. module: intrastat_product
+#: model:ir.actions.act_window,name:intrastat_product.intrastat_unit_action
+#: model:ir.ui.menu,name:intrastat_product.intrastat_unit_menu
+msgid "Supplementary Units"
+msgstr "Supplementary Units"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_computation_line_suppl_unit_qty
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_line_suppl_unit_qty
+msgid "Supplementary Units Quantity"
+msgstr "Supplementary Units Quantity"
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:639
+#, python-format
+msgid "The Declaration Action has been set to 'nihil'."
+msgstr "The Declaration Action has been set to 'nihil'."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:396
+#, python-format
+msgid "The default Incoterm of the Company is not set, please configure it first."
+msgstr "The default Incoterm of the Company is not set, please configure it first."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:385
+#, python-format
+msgid "The default Intrastat Transport Mode of the Company is not set, please configure it first."
+msgstr "The default Intrastat Transport Mode of the Company is not set, please configure it first."
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_sale_order_intrastat_transport_id
+msgid "This information is used in Intrastat reports"
+msgstr "This information is used in Intrastat reports"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_total_amount
+msgid "Total Fiscal Amount"
+msgstr "Total Fiscal Amount"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_tree
+msgid "Total amount"
+msgstr "Suma kwot"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_total_amount
+msgid "Total fiscal amount in company currency of the declaration."
+msgstr "Total fiscal amount in company currency of the declaration."
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_form
+msgid "Transaction"
+msgstr "Transakcja"
+
+#. module: intrastat_product
+#: model:ir.actions.act_window,name:intrastat_product.intrastat_transaction_action
+#: model:ir.ui.menu,name:intrastat_product.intrastat_transaction_menu
+msgid "Transaction Types"
+msgstr "Transaction Types"
+
+#. module: intrastat_product
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_computation_line_view_tree
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_form
+msgid "Transactions"
+msgstr "Transakcje"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_transport_id
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_transport_id
+#: model:ir.model.fields,field_description:intrastat_product.field_sale_order_intrastat_transport_id
+msgid "Transport Mode"
+msgstr "Transport Mode"
+
+#. module: intrastat_product
+#: model:ir.actions.act_window,name:intrastat_product.intrastat_transport_action
+#: model:ir.ui.menu,name:intrastat_product.intrastat_transport_menu
+msgid "Transport Modes"
+msgstr "Transport Modes"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_type
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_type
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_type
+#: model:ir.ui.view,arch_db:intrastat_product.intrastat_product_declaration_view_search
+msgid "Type"
+msgstr "Typ"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_company_country_code
+msgid "Used in views and methods of localization modules."
+msgstr "Used in views and methods of localization modules."
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_revision
+msgid "Used to keep track of changes"
+msgstr "Used to keep track of changes"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_valid
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_valid
+msgid "Valid"
+msgstr "Valid"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_stock_warehouse
+msgid "Warehouse"
+msgstr "Magazyn"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_computation_line_weight
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_line_weight
+msgid "Weight"
+msgstr "Waga"
+
+#. module: intrastat_product
+#: model:ir.model.fields,field_description:intrastat_product.field_intrastat_product_declaration_year
+msgid "Year"
+msgstr "Rok"
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_year_month
+msgid "Year and month of the declaration."
+msgstr "Year and month of the declaration."
+
+#. module: intrastat_product
+#: model:ir.model.fields,help:intrastat_product.field_intrastat_product_declaration_note
+msgid "You can add some comments here if you want."
+msgstr "You can add some comments here if you want."
+
+#. module: intrastat_product
+#: code:addons/intrastat_product/models/intrastat_product_declaration.py:182
+#, python-format
+msgid "You must set company's country !"
+msgstr "You must set company's country !"
+
+#. module: intrastat_product
+#: model:ir.model,name:intrastat_product.model_res_config_settings
+msgid "res.config.settings"
+msgstr "res.config.settings"
+
