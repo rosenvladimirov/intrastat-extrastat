@@ -1004,6 +1004,13 @@ class IntrastatProductDeclarationLine(models.Model):
     def name_get(self):
         result = []
         for declar in self:
-            name = ' - '.join([declar.hs_code_id.local_code, declar.transaction_id.code, declar.src_dest_country_id.code])
+            name = []
+            if declar.hs_code_id and declar.hs_code_id.local_code:
+                name.append(declar.hs_code_id.local_code)
+            if declar.transaction_id and declar.transaction_id.code:
+                name.append(declar.transaction_id.code)
+            if declar.src_dest_country_id and declar.src_dest_country_id.code:
+                name.append(declar.src_dest_country_id.code)
+            name = ' - '.join(name)
             result.append((declar.id, name))
         return result
