@@ -30,10 +30,10 @@ class HSCode(models.Model):
         "The national code starts with the 6 digits of the H.S. and often "
         "has a few additional digits to extend the H.S. code.")
     active = fields.Boolean(default=True)
-    #company_id = fields.Many2one(
-    #    'res.company', string='Company', readonly=True, required=True,
-    #    default=lambda self: self.env['res.company']._company_default_get(
-    #        'hs.code'))
+    company_id = fields.Many2one(
+       'res.company', string='Company', readonly=True, required=True,
+       default=lambda self: self.env['res.company']._company_default_get(
+           'hs.code'))
     product_categ_ids = fields.One2many(
         comodel_name='product.category',
         inverse_name='hs_code_id',

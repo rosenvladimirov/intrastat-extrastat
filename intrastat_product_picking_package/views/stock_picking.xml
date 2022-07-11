@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_picking_intrastat_form" model="ir.ui.view">
+        <field name="name">delivery.stock.picking_intrastat.form.view</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Intrastat information" attrs="{'invisible': [('picking_type_code', '!=', 'outgoing')]}">
+                    <field name="intrastat_ids">
+                        <tree create="0">
+                            <field name="hs_code_id"/>
+                            <field name="weight"/>
+                            <field name="gross_weight"/>
+                            <field name="hs_code" invisible="1"/>
+                            <field name="picking_id" invisible="1"/>
+                        </tree>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
