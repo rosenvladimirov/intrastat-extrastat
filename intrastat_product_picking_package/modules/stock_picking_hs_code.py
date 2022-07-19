@@ -20,6 +20,14 @@ class Picking(models.Model):
                 record.write({'intrastat_ids': self.env['stock.picking.intrastat'].compute_intrastat_data(record)})
         return res
 
+    @api.multi
+    def get_hs_code(self):
+        for picking_id in self:
+            intrastat_ids = self.env['stock.picking.intrastat'].compute_intrastat_data(picking_id)
+            picking_id.write({
+                'intrastat_ids': intrastat_ids,
+            })
+
 
 class StockQuantPackage(models.Model):
     _inherit = "stock.quant.package"
@@ -96,6 +104,7 @@ class AccountInvoiceLine(models.Model):
             picking_ids = self.env['stock.picking'].browse(self._context['picking_id'])
         if not picking_ids:
             picking_ids = self.mapped('picking_id')
+        # _logger.info("PICKING %s:%s" % (picking_ids, self._context))
         for line in picking_ids:
             for intrastat in line.intrastat_ids:
                 hs_code_id = intrastat.hs_code_id
