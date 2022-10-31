@@ -100,7 +100,7 @@ class AccountInvoiceLine(models.Model):
         if self._context.get('invoice_id'):
             invoice_ids = self.env['account.invoice'].browse(self._context['invoice_id'])
             picking_ids = invoice_ids.mapped('picking_ids')
-        if self._context.get('picking_id'):
+        if self._context.get('active_model') == 'stock.picking' and self._context.get('picking_id'):
             picking_ids = self.env['stock.picking'].browse(self._context['picking_id'])
         if not picking_ids:
             picking_ids = self.mapped('picking_id')
