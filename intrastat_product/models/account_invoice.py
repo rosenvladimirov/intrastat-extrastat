@@ -39,7 +39,7 @@ class AccountInvoice(models.Model):
         ondelete='restrict')
     intrastat = fields.Char(
         string='Intrastat Declaration',
-        related='company_id.intrastat', readonly=True, compute_sudo=True)
+        related='company_id.intrastat', readonly=True)
 
     @api.multi
     @api.depends('partner_shipping_id.country_id', 'partner_id.country_id')
